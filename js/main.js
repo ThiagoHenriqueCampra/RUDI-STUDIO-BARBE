@@ -2,7 +2,7 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 $$('[data-info]').forEach(e => { if (CONFIG[e.dataset.info]) e.textContent = CONFIG[e.dataset.info]; });
 $$('[data-preco]').forEach(e => { if (CONFIG.precos[e.dataset.preco]) e.textContent = CONFIG.precos[e.dataset.preco]; });
 if (CONFIG.mapaEmbed) {
-  const f = Object.assign(document.createElement('iframe'), { src: CONFIG.mapaEmbed, title: 'Mapa da RUDI Studio Barber', loading: 'lazy' });
+  const f = Object.assign(document.createElement('iframe'), { src: CONFIG.mapaEmbed, title: 'Mapa da RUDI Studio Barbearia', loading: 'lazy' });
   $('#mapa').replaceChildren(f);
 }
 if (CONFIG.portfolio) {
